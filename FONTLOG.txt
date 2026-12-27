@@ -1,0 +1,44 @@
+FONTLOG for Etain music font
+
+Etain is a free music font inspired by Parisian music engraving from around 1800, mainly the prints of Jean-Jérôme Imbault. It is named after étain, French for tin and pewter — one of the metals used for engraving music plates in Paris.
+
+The font is licensed under the SIL Open Font License, Version 1.1.
+
+https://github.com/mikkopatama/etainfont
+
+
+Change log
+----------
+
+27 December 2026 (v. 0.8)
+
+First public version, 238 glyphs. Comes with Etain Text for using the symbols in running text.
+
+- Included:
+	Clefs: G, F and C clefs with their octave variants, and smaller clefs for clef changes
+	Noteheads: black, half, whole and double whole, also slashed and in parentheses
+	Flags from 8th to 32nd
+	Rests from longa to 32nd, and the old style quarter rest
+	All standard accidentals, up to triple sharp and triple flat
+	Time signature numbers, common time and cut time
+	Dynamics from pppppp to ffffff, with the common sf, fz and rf signs
+	All articulations
+	Common and precomposed ornaments
+	Fermatas, segno and coda
+	Tuplet numbers, tremolos, trill and arpeggio lines
+	Barlines, repeat signs, braces and brackets
+
+- Stylistic sets:
+	ss01 Noteheads for small staves
+	ss02 Period forms (gClef, fClef, accidentalDoubleSharp, ornamentTrill)
+	ss05 Oversized noteheads
+
+- Not included yet:
+	64th and shorter flags and rests
+	Bowing marks, pedal marks and fingering numbers
+	Figured bass
+	Breath marks and caesuras
+
+- Good to know:
+	noteheadWhole and noteheadHalf have the same shape on purpose, this is how most of them look in the original print
+	Etain.json has heavier staff lines, barlines and beams than Eugene, to match the inky look of the originals
