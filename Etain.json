@@ -41,17 +41,17 @@
   "glyphAdvanceWidths": {
     "accidentalBracketLeft": 0.364,
     "accidentalBracketRight": 0.364,
-    "accidentalDoubleFlat": 1.628,
+    "accidentalDoubleFlat": 1.652,
     "accidentalDoubleSharp": 0.932,
-    "accidentalFlat": 0.844,
+    "accidentalFlat": 0.856,
     "accidentalNatural": 0.736,
-    "accidentalNaturalFlat": 1.764,
-    "accidentalNaturalSharp": 1.864,
+    "accidentalNaturalFlat": 1.776,
+    "accidentalNaturalSharp": 1.86,
     "accidentalParensLeft": 0.464,
     "accidentalParensRight": 0.464,
-    "accidentalSharp": 0.952,
-    "accidentalSharpSharp": 1.984,
-    "accidentalTripleFlat": 2.412,
+    "accidentalSharp": 0.948,
+    "accidentalSharpSharp": 1.98,
+    "accidentalTripleFlat": 2.448,
     "accidentalTripleSharp": 1.948,
     "articAccentAbove": 2.128,
     "articAccentBelow": 2.128,
@@ -140,12 +140,12 @@
     "fClefChange": 2.584,
     "fermataAbove": 2.368,
     "fermataBelow": 2.368,
-    "flag16thDown": 1.36,
-    "flag16thUp": 1.112,
-    "flag32ndDown": 1.36,
-    "flag32ndUp": 1.112,
-    "flag8thDown": 1.196,
-    "flag8thUp": 1.176,
+    "flag16thDown": 1.144,
+    "flag16thUp": 1.068,
+    "flag32ndDown": 1.08,
+    "flag32ndUp": 1.04,
+    "flag8thDown": 1.104,
+    "flag8thUp": 1.1,
     "gClef": 2.448,
     "gClef15ma": 2.448,
     "gClef15mb": 2.448,
@@ -242,13 +242,13 @@
     "restWhole": 1.176,
     "segno": 2.264,
     "timeSig0": 1.888,
-    "timeSig1": 1.236,
-    "timeSig2": 1.932,
-    "timeSig3": 1.876,
-    "timeSig4": 1.988,
+    "timeSig1": 1.272,
+    "timeSig2": 1.98,
+    "timeSig3": 1.86,
+    "timeSig4": 1.996,
     "timeSig5": 1.632,
-    "timeSig6": 1.76,
-    "timeSig7": 1.664,
+    "timeSig6": 1.948,
+    "timeSig7": 1.748,
     "timeSig8": 1.724,
     "timeSig9": 1.904,
     "timeSigCommon": 2.492,
@@ -257,13 +257,13 @@
     "tremolo2": 0.576,
     "tremolo3": 0.576,
     "tuplet0": 1.064,
-    "tuplet1": 0.696,
-    "tuplet2": 1.096,
+    "tuplet1": 0.716,
+    "tuplet2": 1.124,
     "tuplet3": 0.992,
     "tuplet4": 1.14,
     "tuplet5": 0.928,
-    "tuplet6": 0.996,
-    "tuplet7": 0.944,
+    "tuplet6": 1.104,
+    "tuplet7": 0.992,
     "tuplet8": 0.976,
     "tuplet9": 1.08,
     "tupletColon": 0.544,
@@ -588,12 +588,12 @@
     },
     "accidentalDoubleFlat": {
       "bBoxNE": [
-        1.608,
-        1.736
+        1.632,
+        1.756
       ],
       "bBoxSW": [
-        -0.001,
-        -0.744
+        0.008,
+        -0.784
       ]
     },
     "accidentalDoubleSharp": {
@@ -608,42 +608,42 @@
     },
     "accidentalFlat": {
       "bBoxNE": [
-        0.824,
-        1.736
+        0.836,
+        1.756
       ],
       "bBoxSW": [
-        -0.001,
-        -0.744
+        0.008,
+        -0.784
       ]
     },
     "accidentalNatural": {
       "bBoxNE": [
-        0.701,
-        1.56
+        0.708,
+        1.616
       ],
       "bBoxSW": [
         0.028,
-        -1.52
+        -1.536
       ]
     },
     "accidentalNaturalFlat": {
       "bBoxNE": [
-        1.744,
-        1.736
+        1.756,
+        1.756
       ],
       "bBoxSW": [
         0.028,
-        -1.52
+        -1.536
       ]
     },
     "accidentalNaturalSharp": {
       "bBoxNE": [
-        1.864,
-        1.56
+        1.86,
+        1.616
       ],
       "bBoxSW": [
         0.028,
-        -1.52
+        -1.536
       ]
     },
     "accidentalParensLeft": {
@@ -668,42 +668,42 @@
     },
     "accidentalSharp": {
       "bBoxNE": [
-        0.952,
-        1.0
+        0.948,
+        1.128
       ],
       "bBoxSW": [
-        0.0,
-        -1.056
+        0.003,
+        -1.108
       ]
     },
     "accidentalSharpSharp": {
       "bBoxNE": [
-        1.984,
-        1.0
+        1.98,
+        1.128
       ],
       "bBoxSW": [
-        0.0,
-        -1.056
+        0.003,
+        -1.108
       ]
     },
     "accidentalTripleFlat": {
       "bBoxNE": [
-        2.392,
-        1.736
+        2.428,
+        1.756
       ],
       "bBoxSW": [
-        -0.001,
-        -0.744
+        0.008,
+        -0.784
       ]
     },
     "accidentalTripleSharp": {
       "bBoxNE": [
         1.949,
-        1.0
+        1.128
       ],
       "bBoxSW": [
-        0.0,
-        -1.056
+        0.003,
+        -1.108
       ]
     },
     "articAccentAbove": {
@@ -1578,62 +1578,62 @@
     },
     "flag16thDown": {
       "bBoxNE": [
-        1.36,
-        3.288
+        1.144,
+        3.201
       ],
       "bBoxSW": [
         0.0,
-        0.008
+        0.08
       ]
     },
     "flag16thUp": {
       "bBoxNE": [
-        1.112,
-        0.0
+        1.068,
+        -0.08
       ],
       "bBoxSW": [
         0.0,
-        -3.324
+        -3.201
       ]
     },
     "flag32ndDown": {
       "bBoxNE": [
-        1.36,
-        3.288
+        1.08,
+        3.173
       ],
       "bBoxSW": [
         0.0,
-        -0.932
+        -0.86
       ]
     },
     "flag32ndUp": {
       "bBoxNE": [
-        1.112,
-        0.92
+        1.04,
+        0.84
       ],
       "bBoxSW": [
         0.0,
-        -3.324
+        -3.121
       ]
     },
     "flag8thDown": {
       "bBoxNE": [
-        1.196,
-        3.388
+        1.104,
+        2.998
       ],
       "bBoxSW": [
         0.0,
-        0.0
+        0.08
       ]
     },
     "flag8thUp": {
       "bBoxNE": [
-        1.176,
-        -0.004
+        1.1,
+        -0.08
       ],
       "bBoxSW": [
         0.0,
-        -2.604
+        -2.798
       ]
     },
     "gClef": {
@@ -2598,17 +2598,17 @@
     },
     "timeSig1": {
       "bBoxNE": [
-        1.156,
-        1.092
+        1.192,
+        1.098
       ],
       "bBoxSW": [
-        0.08,
-        -1.08
+        0.078,
+        -1.088
       ]
     },
     "timeSig2": {
       "bBoxNE": [
-        1.852,
+        1.9,
         1.088
       ],
       "bBoxSW": [
@@ -2618,22 +2618,22 @@
     },
     "timeSig3": {
       "bBoxNE": [
-        1.796,
-        1.096
+        1.78,
+        1.092
       ],
       "bBoxSW": [
         0.08,
-        -1.096
+        -1.092
       ]
     },
     "timeSig4": {
       "bBoxNE": [
-        1.924,
+        1.916,
         1.076
       ],
       "bBoxSW": [
         0.08,
-        -1.076
+        -1.088
       ]
     },
     "timeSig5": {
@@ -2648,7 +2648,7 @@
     },
     "timeSig6": {
       "bBoxNE": [
-        1.68,
+        1.868,
         1.088
       ],
       "bBoxSW": [
@@ -2658,7 +2658,7 @@
     },
     "timeSig7": {
       "bBoxNE": [
-        1.584,
+        1.668,
         1.088
       ],
       "bBoxSW": [
@@ -2748,22 +2748,22 @@
     },
     "tuplet1": {
       "bBoxNE": [
-        0.657,
-        1.249
+        0.675,
+        1.247
       ],
       "bBoxSW": [
         0.04,
-        0.004
+        0.0
       ]
     },
     "tuplet2": {
       "bBoxNE": [
-        1.057,
-        1.249
+        1.083,
+        1.248
       ],
       "bBoxSW": [
         0.04,
-        -0.001
+        0.0
       ]
     },
     "tuplet3": {
@@ -2778,7 +2778,7 @@
     },
     "tuplet4": {
       "bBoxNE": [
-        1.109,
+        1.1,
         1.248
       ],
       "bBoxSW": [
@@ -2798,22 +2798,22 @@
     },
     "tuplet6": {
       "bBoxNE": [
-        0.958,
-        1.249
+        1.064,
+        1.248
       ],
       "bBoxSW": [
         0.04,
-        -0.001
+        0.0
       ]
     },
     "tuplet7": {
       "bBoxNE": [
-        0.903,
-        1.249
+        0.952,
+        1.248
       ],
       "bBoxSW": [
         0.04,
-        -0.001
+        0.0
       ]
     },
     "tuplet8": {
