@@ -1,6 +1,8 @@
 # etainfont
 Étain is a SMuFL-compliant OpenType music font inspired by Parisian music engraving from around 1800.
 
+<img src="/Screenshot.png" alt="Étain sampler page: a passage from Reicha's Études op. 30, time signatures, notes, rests, accidentals, articulations, ornaments and dynamics" />
+
 ---
 
 ## Installation
